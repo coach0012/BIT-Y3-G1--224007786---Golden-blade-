@@ -82,4 +82,4 @@ Execute these in the browser after importing the seed. I could not run PHP/MySQL
 | 15 | Invalid ID | `/pages/appointment-detail.php?id=9999` | Friendly "Appointment not found" page (HTTP 404) | `not_found_page()` | ☐ |
 
 ## 5. Test evidence
-For submission, paste a screenshot (or the observed result) for each row of the matrix into a `docs/test-evidence/` folder and link it here.
+I will soon upload video demo
