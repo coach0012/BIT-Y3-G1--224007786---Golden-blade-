@@ -83,4 +83,5 @@ Execute these in the browser after importing the seed. I could not run PHP/MySQL
 
 ## 5. Test evidence
 Test Video: https://drive.google.com/file/d/1JeYeQngP795Yq__cwpG_pd6_DRgwyOHI/view?usp=drive_link
-Test Screenshots: 
+
+Test Screenshots: https://github.com/coach0012/BIT-Y3-G1--224007786---Golden-blade-/tree/main/docs
