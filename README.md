@@ -82,4 +82,5 @@ Execute these in the browser after importing the seed. I could not run PHP/MySQL
 | 15 | Invalid ID | `/pages/appointment-detail.php?id=9999` | Friendly "Appointment not found" page (HTTP 404) | `not_found_page()` | ☐ |
 
 ## 5. Test evidence
-I will soon upload video demo
+Test Video: https://drive.google.com/file/d/1JeYeQngP795Yq__cwpG_pd6_DRgwyOHI/view?usp=drive_link
+Test Screenshots: 
